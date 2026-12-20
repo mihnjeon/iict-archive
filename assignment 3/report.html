@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>음료 자판기 | 과제 보고서</title>
+  <link rel="preload" href="../fonts/GowunDodum-Korean.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <main class="report">
+    <a href="../index.html">← 포트폴리오로 돌아가기</a>
+    <article>
+      <header>
+        <h1>음료 자판기</h1>
+      </header>
+
+      <h2>작동 방식</h2>
+      <div class="report-states">
+        <section>
+          <h3>기본 화면</h3>
+          <figure>
+            <img src="./report-default.png" width="315" height="391" alt="남은 음료가 5개이고 버튼이 작고 어두운 검붉은색으로 표시된 자판기">
+          </figure>
+          <p>마우스가 버튼 밖에 있을 때 버튼은 작고 어두운 검붉은색으로 보입니다.</p>
+        </section>
+        <section>
+          <h3>마우스를 버튼 위에 올렸을 때</h3>
+          <figure>
+            <img src="./report-hover.png" width="306" height="391" alt="왼쪽 위 음료 버튼이 다른 버튼보다 크고 밝게 표시된 자판기">
+          </figure>
+          <p>마우스를 버튼 위에 올리면 버튼의 크기가 커지고 색이 밝아져 마우스 위치에 따른 차이를 확인할 수 있습니다.</p>
+        </section>
+        <section>
+          <h3>버튼을 눌렀을 때</h3>
+          <figure>
+            <img src="./report-dispense.png" width="305" height="393" alt="빨간 음료가 배출구에 놓이고 남은 음료 수가 4개로 줄어든 자판기">
+          </figure>
+          <p>버튼을 누르면 해당 버튼이 밝은 빨간색으로 켜지고, 그 버튼에 해당하는 색의 음료가 배출구로 떨어집니다. 음료가 나올 때마다 화면에 표시되는 남은 음료 수가 하나씩 줄어듭니다.</p>
+        </section>
+        <section>
+          <h3>초기화</h3>
+          <figure>
+            <img src="./report-reset.png" width="315" height="391" alt="배출구가 비고 남은 음료 수가 5개로 돌아온 자판기">
+          </figure>
+          <p><kbd>R</kbd>이나 <kbd>r</kbd> 키를 누르면 남은 음료 수, 음료의 위치와 속도, 버튼 상태, 안내 문구가 초기화됩니다.</p>
+        </section>
+      </div>
+      <p><a href="./index.html">프로젝트 실행하기</a></p>
+    </article>
+  </main>
+</body>
+</html>

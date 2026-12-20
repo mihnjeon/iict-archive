@@ -1,0 +1,260 @@
+@font-face {
+  /* This font file contains the Hangul glyphs used in the archive and reports. */
+  font-family: "Gowun Dodum";
+  src: url("./fonts/GowunDodum-Korean.woff2") format("woff2");
+  font-weight: 400;
+  font-display: optional;
+  unicode-range: U+1100-11FF, U+3130-318F, U+A960-A97F, U+AC00-D7FF, U+FFA0-FFDC;
+}
+
+:root {
+  color-scheme: light;
+  --paper: #f8f7f2;
+  --ink: #191917;
+  --muted: #57554d;
+  --line: #d6d3c9;
+  --latin-font: Georgia, "Times New Roman";
+  font-family: "Gowun Dodum", var(--latin-font), "Apple SD Gothic Neo", "Malgun Gothic", serif;
+  font-variant-numeric: lining-nums;
+  font-weight: 400;
+  color: var(--ink);
+  background: var(--paper);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+code,
+kbd {
+  font-family: inherit;
+}
+
+a {
+  color: inherit;
+  text-underline-offset: 0.26em;
+}
+
+a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 5px;
+}
+
+.site {
+  width: min(100% - clamp(2rem, 9vw, 9rem), 74rem);
+  margin-inline: auto;
+  padding-bottom: clamp(3rem, 9vw, 8rem);
+}
+
+.hero {
+  padding-block: clamp(1.75rem, 4.5vw, 4rem) clamp(2.75rem, 7vw, 6rem);
+}
+
+.course {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 1rem;
+  margin: 0;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--line);
+  font-size: 0.875rem;
+}
+
+.course span {
+  color: var(--muted);
+}
+
+.hero h1 {
+  margin: clamp(2.5rem, 6.5vw, 5.5rem) 0 0;
+  font: 400 clamp(2.25rem, 9.25vw, 8.75rem) / 0.9 var(--latin-font), serif;
+  letter-spacing: -0.052em;
+}
+
+.year-range {
+  font-family: var(--latin-font), serif;
+  font-size: 0.96em;
+  font-weight: 400;
+  letter-spacing: normal;
+}
+
+.section-title {
+  margin: 0 0 1.25rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--ink);
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.work-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(2rem, 4vw, 4.5rem) clamp(1.25rem, 3vw, 3rem);
+}
+
+.work-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.preview {
+  position: relative;
+  flex: none;
+  aspect-ratio: 8 / 5;
+}
+
+.preview img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.preview-photo {
+  background: #2d2d2d;
+}
+
+.preview-random {
+  background: #2a2a2d;
+}
+
+.preview-random img {
+  object-fit: cover;
+  object-position: center 72%;
+}
+
+.preview-button {
+  background: #f5f0e1;
+}
+
+.preview-data {
+  background: #fff;
+}
+
+.work-details {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding-block: 1.25rem 1.45rem;
+}
+
+.work-details p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.93rem;
+  line-height: 1.65;
+  word-break: keep-all;
+}
+
+.work-details .assignment {
+  font-family: var(--latin-font), serif;
+  font-size: 0.75rem;
+  font-weight: 400;
+  letter-spacing: 0.015em;
+}
+
+.work-details h3 {
+  margin: 0.45rem 0 0.5rem;
+  font-size: clamp(1.125rem, 2.1vw, 1.75rem);
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: -0.045em;
+  word-break: keep-all;
+}
+
+.work-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.625rem 1.35rem;
+  align-items: baseline;
+  margin-top: auto;
+  padding-top: 1.1rem;
+  font-size: 0.875rem;
+}
+
+.work-links a {
+  font-weight: 650;
+}
+
+.work-links a:hover {
+  text-decoration-thickness: 2px;
+}
+
+.report {
+  width: min(100% - 2.5rem, 46rem);
+  margin-inline: auto;
+  padding-block: clamp(2rem, 7vw, 5rem);
+  line-height: 1.8;
+  word-break: keep-all;
+}
+
+.report h1 {
+  margin: 1.75rem 0 0;
+  font-size: clamp(1.75rem, 5.5vw, 3rem);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.05em;
+}
+
+.report h2 {
+  margin: 2rem 0 0.3rem;
+  font-size: 1.2rem;
+}
+
+.report p {
+  margin: 0.75rem 0 0;
+}
+
+.report figure {
+  margin: 1.75rem 0;
+}
+
+.report figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+}
+
+.report figcaption {
+  margin-top: 0.4rem;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.report-states {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.report-states h3 {
+  margin: 0.75rem 0 0.5rem;
+  font-size: 1rem;
+}
+
+.report-states figure {
+  margin: 0;
+  max-width: 20rem;
+}
+
+@media (max-width: 43rem) {
+  .work-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 33rem) {
+  .report-states {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
